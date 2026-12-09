@@ -1,0 +1,9 @@
+services:
+  supportdesk:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data
